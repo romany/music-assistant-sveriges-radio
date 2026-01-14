@@ -11,4 +11,5 @@
 
    Example (run on host):
 
-   ```docker cp sverigesradio musicassistant:/app/venv/lib/python3.13/site-packages/music_assistant/providers/sverigesradio
+      ```bash
+   docker cp sverigesradio musicassistant:/app/venv/lib/python3.13/site-packages/music_assistant/providers/sverigesradio
